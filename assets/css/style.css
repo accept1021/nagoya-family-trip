@@ -71,9 +71,9 @@ p { margin: 0; }
 
 .hero__media {
   position: absolute; inset: 0;
-  background-image: url("../images/hero-oasis21.jpg");
+  background-image: url("../images/hero-nagoya-night.jpg");
   background-size: cover;
-  background-position: center 42%;
+  background-position: center 58%;
   transform: scale(1.02);
 }
 
@@ -217,7 +217,10 @@ p { margin: 0; }
   font-size: .78rem; font-weight: 650; color: var(--gold);
   display: flex; align-items: center; gap: 6px;
 }
-.ov__meal::before { content: "☕"; font-size: .9rem; }
+.ov__meal::before {
+  content: ""; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--gold); flex: 0 0 auto;
+}
 
 /* ---------------------------------------------------------------- day --- */
 
